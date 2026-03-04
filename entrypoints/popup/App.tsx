@@ -62,7 +62,7 @@ function App() {
                     </div>
                     <div>
                         <h1 className="title">RenderScope</h1>
-                        <p className="subtitle">Launch dual-engine viewer</p>
+                        <p className="subtitle">Launch SSR and CSR Viewer</p>
                     </div>
                 </div>
 
@@ -116,7 +116,7 @@ function App() {
 
                 <div className="footer">
                     <a
-                        href="https://github.com/dsouravcom/ssr-csr-viewer-wxt"
+                        href="https://github.com/dsouravcom/RenderScope"
                         target="_blank"
                         rel="noreferrer"
                         className="footer-link"
@@ -136,7 +136,7 @@ function App() {
                         GitHub
                     </a>
                     <a
-                        href="https://buymeacoffee.com/dsourav"
+                        href="https://ko-fi.com/souravdotdev"
                         target="_blank"
                         rel="noreferrer"
                         className="footer-link coffee"
